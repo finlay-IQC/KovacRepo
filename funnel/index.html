@@ -251,22 +251,30 @@
         <p class="lead center">It takes under 2 minutes and there is no obligation.</p>
 
         <div class="form-embed">
-          <!-- ============================================================
-               FORM OR SURVEY EMBED CODE
-               Paste the GoHighLevel / Typeform / Jotform embed here.
-               The form should collect: project type, budget range, timeline,
-               property type + ownership, name, phone, email.
-
-               On successful submit, redirect the homeowner to:
-                   thank-you.html
-               (script.js appendUtmToUrl() can build the redirect URL with UTMs preserved).
-
-               HIDDEN UTM FIELDS: if your embed tool supports hidden fields,
-               add fields named utm_source, utm_medium, utm_campaign,
-               utm_content, utm_term, fbclid, gclid, ttclid, msclkid.
-               script.js will populate any matching hidden inputs automatically.
-               ============================================================ -->
-          [FORM OR SURVEY EMBED CODE]
+          <!-- GoHighLevel (LeadConnector) inline form embed.
+               NEXT STEPS (not done yet):
+                 1. Set the form's On Submit -> Redirect to thank-you.html in GHL.
+                 2. Add hidden UTM fields (utm_source, utm_medium, utm_campaign,
+                    utm_content, utm_term, fbclid, gclid, ttclid, msclkid);
+                    script.js will auto-populate any matching inputs. -->
+          <iframe
+            src="https://api.leadconnectorhq.com/widget/form/Fo5InVHAk260I0rkSyuU"
+            style="width:100%;min-height:720px;border:none;border-radius:8px"
+            id="inline-Fo5InVHAk260I0rkSyuU"
+            data-layout="{'id':'INLINE'}"
+            data-trigger-type="alwaysShow"
+            data-trigger-value=""
+            data-activation-type="alwaysActivated"
+            data-activation-value=""
+            data-deactivation-type="neverDeactivate"
+            data-deactivation-value=""
+            data-form-name="Form 0"
+            data-height="undefined"
+            data-layout-iframe-id="inline-Fo5InVHAk260I0rkSyuU"
+            data-form-id="Fo5InVHAk260I0rkSyuU"
+            title="Form 0">
+          </iframe>
+          <script src="https://link.msgsndr.com/js/form_embed.js"></script>
         </div>
       </div>
     </section>

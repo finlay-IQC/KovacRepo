@@ -272,16 +272,11 @@ p { margin: 0 0 1em; }
 .section--form { background: var(--surface); border-top: 1px solid var(--line); }
 .form-embed {
   margin-top: 1.6em;
-  min-height: 480px;               /* reserve space to avoid layout shift on embed load */
-  background: var(--bg);
-  border: 1px dashed var(--line);
-  border-radius: var(--radius);
-  padding: 24px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  color: var(--ink-soft);
+  min-height: 720px;               /* reserve space to avoid layout shift on embed load */
+}
+.form-embed iframe {
+  display: block;
+  width: 100%;
 }
 
 /* ---------- Final CTA ---------- */
